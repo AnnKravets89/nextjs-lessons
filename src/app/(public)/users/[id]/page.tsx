@@ -1,7 +1,16 @@
+import type { Metadata } from 'next';
 import React, {FC} from 'react';
 
 type Props = {
     params: {id: string}
+}
+
+export const generateMetadata = async ({params}: Props): Promise<Metadata> => {
+    const {id} = await params;
+
+    return {
+        title: 'User page title' + id,
+    }
 }
 const UserPage: FC<Props> = async ({params}) => {
 
