@@ -12,7 +12,7 @@ export const generateMetadata = async ({params}: Props): Promise<Metadata> => {
     const {id} = await params;
 
     return {
-        title: 'User page title' + id,
+        title: 'User page title ' + id,
     }
 }
 

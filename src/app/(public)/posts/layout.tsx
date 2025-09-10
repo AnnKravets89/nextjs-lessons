@@ -9,9 +9,7 @@ const PostsLayout = ({ children }: Props) => {
     return (
         <div>
             <hr/>
-            posts layout
             {children}
-            <hr/>
         </div>
     );
 };

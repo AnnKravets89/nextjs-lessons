@@ -9,9 +9,7 @@ const CommentsLayout = ({ children }: Props) => {
     return (
         <div>
             <hr/>
-            comments layout
             {children}
-            <hr/>
         </div>
     );
 };
