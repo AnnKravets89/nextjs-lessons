@@ -1,0 +1,7 @@
+.menu {
+    display: flex;
+    font-size: large;
+    font-weight: bold;
+    margin: 20px;
+    justify-content: space-evenly;
+}
