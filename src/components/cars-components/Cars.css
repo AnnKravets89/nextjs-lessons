@@ -1,0 +1,11 @@
+.cars-container {
+    width: 100%;
+    padding: 30px;
+}
+.cars {
+    width: 100%;
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
